@@ -1,0 +1,203 @@
+
+/* Base */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #303030;
+    font-family: Arial, "Malgun Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+a {
+    color: #245780;
+    text-underline-offset: 3px;
+}
+
+a:focus-visible {
+    outline: 2px solid #245780;
+    outline-offset: 4px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+
+/* Header */
+
+.site-header {
+    border-bottom: 1px solid #dedede;
+}
+
+.header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 32px;
+}
+
+.site-name {
+    font-size: 21px;
+    color: #222;
+    text-decoration: none;
+}
+
+
+/* Profile & Introduction */
+
+.intro {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 48px;
+    padding: 40px 0;
+}
+
+.intro-text {
+    min-width: 0;
+}
+
+.profile {
+    margin: 0;
+    flex: 0 0 240px;
+}
+
+.profile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 8px;
+}
+
+.korean-name {
+    font-size: 17px;
+    color: #595959;
+    margin: 0 0 18px;
+}
+
+.affiliation {
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* Main Content */
+
+p {
+    margin: 0 0 12px;
+}
+
+main section:not(.intro),
+footer.container {
+    border-top: 1px solid #dedede;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 500;
+    color: #222;
+    margin: 0 0 15px;
+}
+
+
+/* Education & Projects */
+
+.entries {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.entries li {
+    display: grid;
+    grid-template-columns: 155px minmax(0, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.entries li:last-child {
+    margin-bottom: 0;
+}
+
+.entries p {
+    margin: 4px 0 0;
+}
+
+.date {
+    color: #595959;
+    font-size: 14px;
+    padding-top: 2px;
+}
+
+
+/* Interests */
+
+.interests {
+    margin: 0;
+    padding-left: 22px;
+}
+
+
+/* Footer */
+
+.copyright {
+    color: #595959;
+    font-size: 13px;
+    margin: 30px 0 0;
+}
+
+footer a {
+    overflow-wrap: anywhere;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .container {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .header-inner {
+        padding: 16px 22px;
+    }
+
+    .intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 32px 0;
+    }
+
+    .profile {
+        flex: none;
+        width: 220px;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .entries li {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+}
